@@ -1,5 +1,5 @@
-#ifndef ${PROJECT_NAME}_CONFIG_HPP
-#define ${PROJECT_NAME}_CONFIG_HPP
+#ifndef helloQuIRK_CONFIG_HPP
+#define helloQuIRK_CONFIG_HPP
 
 #include "SundanceConfig.h"
 
@@ -8,9 +8,9 @@
  */
 
 /* Do we have MPI? */
-#cmakedefine MPI_ENABLED ${MPI_ENABLED}
+/* #undef MPI_ENABLED */
 
 /* Do we have SEACAS? */
-#cmakedefine SEACAS_ENABLED ${SEACAS_ENABLED}
+#define SEACAS_ENABLED ON
 
 #endif

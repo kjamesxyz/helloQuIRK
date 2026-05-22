@@ -2,7 +2,7 @@
 #define VEH_EXAMPLE_SRC_HPP
 
 #include "Sundance.hpp"
-#include "HelloSundanceConfig.hpp"
+#include "helloQuIRK.hpp"
 
 namespace Sundance {
 

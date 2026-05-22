@@ -3,19 +3,22 @@
 # You can order the lists however you like; I usually list them 
 # in alphabetical order but that's not necessary.  
 # ------------------------------------------------------------------
+# cmake_minimum_required(VERSION 3.15) #required min version number
+# project(QuIRK VERSION 0.4.0 LANGUAGES CXX) #defining name of project, version #, and native C languages (CXX=C++)
 
 # List any header files needed for your library
 SET(HEADERS
-		HelloSundance.hpp
+		helloQuIRK.hpp
     VEHExampleSrc.hpp
   )
 
 # List any source files needed for your library
 SET(SOURCES
-		HelloSundance.cpp
+		helloQuIRK.cpp
     VEHExampleSrc.cpp
   )
 
+include_directories(${CMAKE_SOURCE_DIR}/QuIRK)
 
 # ##################################################################
 # ##################################################################

@@ -5,12 +5,11 @@
 # -----------------------------------------------------------------
 
 # Set PROJECT_NAME to the name of your project. 
-# Replace HelloSundance with the name of your project. 
-SET(PROJECT_NAME HelloSundance) 
+SET(PROJECT_NAME helloQuIRK) 
 
 # Set LIB_NAME to the library to be built by your project. 
 # Replace helloSundace with the name of your library
-SET(LIB_NAME helloSundance)
+SET(LIB_NAME helloQuIRK)
 
 # ##################################################################
 # ##################################################################
