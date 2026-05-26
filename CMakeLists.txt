@@ -63,8 +63,10 @@ SET(CMAKE_SHARED_LINKER_FLAGS ${Sundance_EXTRA_LD_FLAGS})
 
 INCLUDE_DIRECTORIES( ${Sundance_INCLUDE_DIRS}
     ${CMAKE_SOURCE_DIR}/src
-    ${CMAKE_CURRENT_BINARY_DIR}/include)
-LINK_DIRECTORIES( ${Sundance_LIBRARY_DIRS} ${CMAKE_SOURCE_DIR}/src)
+    ${CMAKE_CURRENT_BINARY_DIR}/include
+    ${PROJECT_SOURCE_DIR}/QuIRK)
+LINK_DIRECTORIES( ${Sundance_LIBRARY_DIRS} ${CMAKE_SOURCE_DIR}/src
+    ${Sundance_LIBRARY_DIRS} ${CMAKE_SOURCE_DIR}/src)
 
 # Get further information from Sundance
 SET(MPI_ENABLED ${TPL_ENABLE_MPI})
@@ -89,6 +91,7 @@ CONFIGURE_FILE(src/${PROJECT_NAME}Config.hpp.in include/${PROJECT_NAME}Config.hp
 
 ADD_SUBDIRECTORY(etc)
 ADD_SUBDIRECTORY(src)
+add_subdirectory(QuIRK)
 
 # ENABLE_TESTING() must be invoked before the tests directory 
 # gets processed. 

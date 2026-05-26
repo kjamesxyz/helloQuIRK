@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/g++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/lib/cmake/Sundance/../../../include -I/home/kjames13/Code/helloQuIRK/src -I/home/kjames13/Code/helloQuIRK/BUILDS/OPT/include
+CXX_INCLUDES = -I/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/lib/cmake/Sundance/../../../include -I/home/kjames13/Code/helloQuIRK/src -I/home/kjames13/Code/helloQuIRK/BUILDS/OPT/include -I/home/kjames13/Code/helloQuIRK/QuIRK
 
 CXX_FLAGS = -std=c++17 -Wno-register  -Wno-exceptions -fPIC -O3 -finline-functions -DEPETRA_LAPACK3 -O3 -DNDEBUG
 

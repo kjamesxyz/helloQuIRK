@@ -185,6 +185,19 @@ helloQuIRK/fast:
 .PHONY : helloQuIRK/fast
 
 #=============================================================================
+# Target rules for targets named playa_nonlinear_solver
+
+# Build rule for target.
+playa_nonlinear_solver: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 playa_nonlinear_solver
+.PHONY : playa_nonlinear_solver
+
+# fast build rule for target.
+playa_nonlinear_solver/fast:
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build
+.PHONY : playa_nonlinear_solver/fast
+
+#=============================================================================
 # Target rules for targets named TransientHeat2D.exe
 
 # Build rule for target.
@@ -240,6 +253,7 @@ help:
 	@echo "... TransientHeat2D.exe"
 	@echo "... VEHExampleTest.exe"
 	@echo "... helloQuIRK"
+	@echo "... playa_nonlinear_solver"
 .PHONY : help
 
 

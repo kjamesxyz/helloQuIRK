@@ -65,20 +65,53 @@ CMAKE_BINARY_DIR = /home/kjames13/Code/helloQuIRK/BUILDS/OPT
 # The main recursive "all" target.
 all: etc/all
 all: src/all
+all: QuIRK/all
 all: tests/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
 preinstall: etc/preinstall
 preinstall: src/preinstall
+preinstall: QuIRK/preinstall
 preinstall: tests/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: etc/clean
 clean: src/clean
+clean: QuIRK/clean
 clean: tests/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory QuIRK
+
+# Recursive "all" directory target.
+QuIRK/all: QuIRK/bindings/all
+.PHONY : QuIRK/all
+
+# Recursive "preinstall" directory target.
+QuIRK/preinstall: QuIRK/bindings/preinstall
+.PHONY : QuIRK/preinstall
+
+# Recursive "clean" directory target.
+QuIRK/clean: QuIRK/bindings/clean
+.PHONY : QuIRK/clean
+
+#=============================================================================
+# Directory level rules for directory QuIRK/bindings
+
+# Recursive "all" directory target.
+QuIRK/bindings/all: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all
+.PHONY : QuIRK/bindings/all
+
+# Recursive "preinstall" directory target.
+QuIRK/bindings/preinstall:
+.PHONY : QuIRK/bindings/preinstall
+
+# Recursive "clean" directory target.
+QuIRK/bindings/clean: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean
+.PHONY : QuIRK/bindings/clean
 
 #=============================================================================
 # Directory level rules for directory etc
@@ -169,6 +202,32 @@ helloQuIRK: src/CMakeFiles/helloQuIRK.dir/rule
 src/CMakeFiles/helloQuIRK.dir/clean:
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/helloQuIRK.dir/build.make src/CMakeFiles/helloQuIRK.dir/clean
 .PHONY : src/CMakeFiles/helloQuIRK.dir/clean
+
+#=============================================================================
+# Target rules for target QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir
+
+# All Build rule for target.
+QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all: src/CMakeFiles/helloQuIRK.dir/all
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/depend
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles --progress-num=10,11 "Built target playa_nonlinear_solver"
+.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all
+
+# Build rule for subdir invocation for target.
+QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 0
+.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
+
+# Convenience name for target.
+playa_nonlinear_solver: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
+.PHONY : playa_nonlinear_solver
+
+# clean rule for target.
+QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean:
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean
+.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean
 
 #=============================================================================
 # Target rules for target tests/CMakeFiles/TransientHeat2D.exe.dir

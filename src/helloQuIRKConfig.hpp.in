@@ -1,0 +1,16 @@
+#ifndef ${PROJECT_NAME}_CONFIG_HPP
+#define ${PROJECT_NAME}_CONFIG_HPP
+
+#include "SundanceConfig.h"
+
+/* You can put any build-specific configuration parameters here.
+ * For example, did we build Sundance with MPI?
+ */
+
+/* Do we have MPI? */
+#cmakedefine MPI_ENABLED ${MPI_ENABLED}
+
+/* Do we have SEACAS? */
+#cmakedefine SEACAS_ENABLED ${SEACAS_ENABLED}
+
+#endif
