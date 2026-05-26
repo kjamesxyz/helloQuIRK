@@ -34,7 +34,7 @@
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/CMakeFiles/install.dir
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/CMakeFiles/install/local.dir
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/CMakeFiles/install/strip.dir
-/home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir
+/home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/bindings/CMakeFiles/pyplaya.dir
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/bindings/CMakeFiles/test.dir
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/bindings/CMakeFiles/edit_cache.dir
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/bindings/CMakeFiles/rebuild_cache.dir

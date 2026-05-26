@@ -102,7 +102,7 @@ QuIRK/clean: QuIRK/bindings/clean
 # Directory level rules for directory QuIRK/bindings
 
 # Recursive "all" directory target.
-QuIRK/bindings/all: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all
+QuIRK/bindings/all: QuIRK/bindings/CMakeFiles/pyplaya.dir/all
 .PHONY : QuIRK/bindings/all
 
 # Recursive "preinstall" directory target.
@@ -110,7 +110,7 @@ QuIRK/bindings/preinstall:
 .PHONY : QuIRK/bindings/preinstall
 
 # Recursive "clean" directory target.
-QuIRK/bindings/clean: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean
+QuIRK/bindings/clean: QuIRK/bindings/CMakeFiles/pyplaya.dir/clean
 .PHONY : QuIRK/bindings/clean
 
 #=============================================================================
@@ -204,30 +204,30 @@ src/CMakeFiles/helloQuIRK.dir/clean:
 .PHONY : src/CMakeFiles/helloQuIRK.dir/clean
 
 #=============================================================================
-# Target rules for target QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir
+# Target rules for target QuIRK/bindings/CMakeFiles/pyplaya.dir
 
 # All Build rule for target.
-QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all: src/CMakeFiles/helloQuIRK.dir/all
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/depend
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles --progress-num=10,11 "Built target playa_nonlinear_solver"
-.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all
+QuIRK/bindings/CMakeFiles/pyplaya.dir/all:
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/depend
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles --progress-num=10,11 "Built target pyplaya"
+.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/all
 
 # Build rule for subdir invocation for target.
-QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 5
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/all
+QuIRK/bindings/CMakeFiles/pyplaya.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 QuIRK/bindings/CMakeFiles/pyplaya.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 0
-.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
+.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
 
 # Convenience name for target.
-playa_nonlinear_solver: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
-.PHONY : playa_nonlinear_solver
+pyplaya: QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
+.PHONY : pyplaya
 
 # clean rule for target.
-QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean:
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean
-.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/clean
+QuIRK/bindings/CMakeFiles/pyplaya.dir/clean:
+	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/clean
+.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/clean
 
 #=============================================================================
 # Target rules for target tests/CMakeFiles/TransientHeat2D.exe.dir

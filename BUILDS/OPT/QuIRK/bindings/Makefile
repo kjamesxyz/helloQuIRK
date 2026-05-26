@@ -172,42 +172,42 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule:
-	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
-.PHONY : QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
+QuIRK/bindings/CMakeFiles/pyplaya.dir/rule:
+	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
+.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
 
 # Convenience name for target.
-playa_nonlinear_solver: QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/rule
-.PHONY : playa_nonlinear_solver
+pyplaya: QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
+.PHONY : pyplaya
 
 # fast build rule for target.
-playa_nonlinear_solver/fast:
-	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build
-.PHONY : playa_nonlinear_solver/fast
+pyplaya/fast:
+	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/build
+.PHONY : pyplaya/fast
 
-bindPlayaNonlinearSolver.o: bindPlayaNonlinearSolver.cpp.o
-.PHONY : bindPlayaNonlinearSolver.o
+bindPlaya.o: bindPlaya.cpp.o
+.PHONY : bindPlaya.o
 
 # target to build an object file
-bindPlayaNonlinearSolver.cpp.o:
-	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/bindPlayaNonlinearSolver.cpp.o
-.PHONY : bindPlayaNonlinearSolver.cpp.o
+bindPlaya.cpp.o:
+	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/bindPlaya.cpp.o
+.PHONY : bindPlaya.cpp.o
 
-bindPlayaNonlinearSolver.i: bindPlayaNonlinearSolver.cpp.i
-.PHONY : bindPlayaNonlinearSolver.i
+bindPlaya.i: bindPlaya.cpp.i
+.PHONY : bindPlaya.i
 
 # target to preprocess a source file
-bindPlayaNonlinearSolver.cpp.i:
-	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/bindPlayaNonlinearSolver.cpp.i
-.PHONY : bindPlayaNonlinearSolver.cpp.i
+bindPlaya.cpp.i:
+	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/bindPlaya.cpp.i
+.PHONY : bindPlaya.cpp.i
 
-bindPlayaNonlinearSolver.s: bindPlayaNonlinearSolver.cpp.s
-.PHONY : bindPlayaNonlinearSolver.s
+bindPlaya.s: bindPlaya.cpp.s
+.PHONY : bindPlaya.s
 
 # target to generate assembly for a file
-bindPlayaNonlinearSolver.cpp.s:
-	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/build.make QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/bindPlayaNonlinearSolver.cpp.s
-.PHONY : bindPlayaNonlinearSolver.cpp.s
+bindPlaya.cpp.s:
+	cd /home/kjames13/Code/helloQuIRK/BUILDS/OPT && $(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/bindPlaya.cpp.s
+.PHONY : bindPlaya.cpp.s
 
 # Help Target
 help:
@@ -222,10 +222,10 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
-	@echo "... playa_nonlinear_solver"
-	@echo "... bindPlayaNonlinearSolver.o"
-	@echo "... bindPlayaNonlinearSolver.i"
-	@echo "... bindPlayaNonlinearSolver.s"
+	@echo "... pyplaya"
+	@echo "... bindPlaya.o"
+	@echo "... bindPlaya.i"
+	@echo "... bindPlaya.s"
 .PHONY : help
 
 

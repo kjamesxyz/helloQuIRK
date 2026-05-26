@@ -80,7 +80,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "src/CMakeFiles/helloQuIRK.dir/DependInfo.cmake"
-  "QuIRK/bindings/CMakeFiles/playa_nonlinear_solver.dir/DependInfo.cmake"
+  "QuIRK/bindings/CMakeFiles/pyplaya.dir/DependInfo.cmake"
   "tests/CMakeFiles/TransientHeat2D.exe.dir/DependInfo.cmake"
   "tests/CMakeFiles/LotkaVolterra2D.exe.dir/DependInfo.cmake"
   "tests/CMakeFiles/VEHExampleTest.exe.dir/DependInfo.cmake"
