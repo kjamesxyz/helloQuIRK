@@ -44,6 +44,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/bindings/cmake_install.cmake")
+  include("/home/kjames13/Code/helloQuIRK/BUILDS/OPT/QuIRK/quirk/cmake_install.cmake")
 endif()
 

@@ -65,53 +65,23 @@ CMAKE_BINARY_DIR = /home/kjames13/Code/helloQuIRK/BUILDS/OPT
 # The main recursive "all" target.
 all: etc/all
 all: src/all
-all: QuIRK/all
+all: python/all
 all: tests/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
 preinstall: etc/preinstall
 preinstall: src/preinstall
-preinstall: QuIRK/preinstall
+preinstall: python/preinstall
 preinstall: tests/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: etc/clean
 clean: src/clean
-clean: QuIRK/clean
+clean: python/clean
 clean: tests/clean
 .PHONY : clean
-
-#=============================================================================
-# Directory level rules for directory QuIRK
-
-# Recursive "all" directory target.
-QuIRK/all: QuIRK/bindings/all
-.PHONY : QuIRK/all
-
-# Recursive "preinstall" directory target.
-QuIRK/preinstall: QuIRK/bindings/preinstall
-.PHONY : QuIRK/preinstall
-
-# Recursive "clean" directory target.
-QuIRK/clean: QuIRK/bindings/clean
-.PHONY : QuIRK/clean
-
-#=============================================================================
-# Directory level rules for directory QuIRK/bindings
-
-# Recursive "all" directory target.
-QuIRK/bindings/all: QuIRK/bindings/CMakeFiles/pyplaya.dir/all
-.PHONY : QuIRK/bindings/all
-
-# Recursive "preinstall" directory target.
-QuIRK/bindings/preinstall:
-.PHONY : QuIRK/bindings/preinstall
-
-# Recursive "clean" directory target.
-QuIRK/bindings/clean: QuIRK/bindings/CMakeFiles/pyplaya.dir/clean
-.PHONY : QuIRK/bindings/clean
 
 #=============================================================================
 # Directory level rules for directory etc
@@ -142,6 +112,51 @@ etc/SolverParameters/preinstall:
 # Recursive "clean" directory target.
 etc/SolverParameters/clean:
 .PHONY : etc/SolverParameters/clean
+
+#=============================================================================
+# Directory level rules for directory python
+
+# Recursive "all" directory target.
+python/all: python/bindings/all
+.PHONY : python/all
+
+# Recursive "preinstall" directory target.
+python/preinstall: python/bindings/preinstall
+.PHONY : python/preinstall
+
+# Recursive "clean" directory target.
+python/clean: python/bindings/clean
+.PHONY : python/clean
+
+#=============================================================================
+# Directory level rules for directory python/bindings
+
+# Recursive "all" directory target.
+python/bindings/all: python/bindings/trampolines/all
+.PHONY : python/bindings/all
+
+# Recursive "preinstall" directory target.
+python/bindings/preinstall: python/bindings/trampolines/preinstall
+.PHONY : python/bindings/preinstall
+
+# Recursive "clean" directory target.
+python/bindings/clean: python/bindings/trampolines/clean
+.PHONY : python/bindings/clean
+
+#=============================================================================
+# Directory level rules for directory python/bindings/trampolines
+
+# Recursive "all" directory target.
+python/bindings/trampolines/all:
+.PHONY : python/bindings/trampolines/all
+
+# Recursive "preinstall" directory target.
+python/bindings/trampolines/preinstall:
+.PHONY : python/bindings/trampolines/preinstall
+
+# Recursive "clean" directory target.
+python/bindings/trampolines/clean:
+.PHONY : python/bindings/trampolines/clean
 
 #=============================================================================
 # Directory level rules for directory src
@@ -202,32 +217,6 @@ helloQuIRK: src/CMakeFiles/helloQuIRK.dir/rule
 src/CMakeFiles/helloQuIRK.dir/clean:
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/helloQuIRK.dir/build.make src/CMakeFiles/helloQuIRK.dir/clean
 .PHONY : src/CMakeFiles/helloQuIRK.dir/clean
-
-#=============================================================================
-# Target rules for target QuIRK/bindings/CMakeFiles/pyplaya.dir
-
-# All Build rule for target.
-QuIRK/bindings/CMakeFiles/pyplaya.dir/all:
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/depend
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles --progress-num=10,11 "Built target pyplaya"
-.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/all
-
-# Build rule for subdir invocation for target.
-QuIRK/bindings/CMakeFiles/pyplaya.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 QuIRK/bindings/CMakeFiles/pyplaya.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/kjames13/Code/helloQuIRK/BUILDS/OPT/CMakeFiles 0
-.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
-
-# Convenience name for target.
-pyplaya: QuIRK/bindings/CMakeFiles/pyplaya.dir/rule
-.PHONY : pyplaya
-
-# clean rule for target.
-QuIRK/bindings/CMakeFiles/pyplaya.dir/clean:
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/clean
-.PHONY : QuIRK/bindings/CMakeFiles/pyplaya.dir/clean
 
 #=============================================================================
 # Target rules for target tests/CMakeFiles/TransientHeat2D.exe.dir

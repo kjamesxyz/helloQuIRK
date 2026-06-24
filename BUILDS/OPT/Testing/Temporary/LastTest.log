@@ -1,10 +1,10 @@
-Start testing: May 22 19:27 UTC
+Start testing: Jun 24 18:31 UTC
 ----------------------------------------------------------
 1/3 Testing: TransientHeat2D
 1/3 Test: TransientHeat2D
 Command: "/home/kjames13/Code/helloQuIRK/BUILDS/OPT/tests/TransientHeat2D.exe"
 Directory: /home/kjames13/Code/helloQuIRK/BUILDS/OPT/tests
-"TransientHeat2D" start time: May 22 19:27 UTC
+"TransientHeat2D" start time: Jun 24 18:31 UTC
 Output:
 ----------------------------------------------------------
 Hello, Sundance!
@@ -24,10 +24,10 @@ error norm = 0.000330902
 tolerance = 0.00110406
 test PASSED
 <end of output>
-Test time =   0.37 sec
+Test time =   0.47 sec
 ----------------------------------------------------------
 Test Passed.
-"TransientHeat2D" end time: May 22 19:27 UTC
+"TransientHeat2D" end time: Jun 24 18:31 UTC
 "TransientHeat2D" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -35,7 +35,7 @@ Test Passed.
 2/3 Test: LotkaVolterra2D
 Command: "/home/kjames13/Code/helloQuIRK/BUILDS/OPT/tests/LotkaVolterra2D.exe"
 Directory: /home/kjames13/Code/helloQuIRK/BUILDS/OPT/tests
-"LotkaVolterra2D" start time: May 22 19:27 UTC
+"LotkaVolterra2D" start time: Jun 24 18:31 UTC
 Output:
 ----------------------------------------------------------
 t=0.03125
@@ -76,18 +76,18 @@ error norm = 0.00346963
 tolerance = 0.00520291
 test PASSED
 <end of output>
-Test time =   3.89 sec
+Test time =   5.20 sec
 ----------------------------------------------------------
 Test Passed.
-"LotkaVolterra2D" end time: May 22 19:27 UTC
-"LotkaVolterra2D" time elapsed: 00:00:03
+"LotkaVolterra2D" end time: Jun 24 18:31 UTC
+"LotkaVolterra2D" time elapsed: 00:00:05
 ----------------------------------------------------------
 
 3/3 Testing: VEHExampleTest
 3/3 Test: VEHExampleTest
 Command: "/home/kjames13/Code/helloQuIRK/BUILDS/OPT/tests/VEHExampleTest.exe"
 Directory: /home/kjames13/Code/helloQuIRK/BUILDS/OPT/tests
-"VEHExampleTest" start time: May 22 19:27 UTC
+"VEHExampleTest" start time: Jun 24 18:31 UTC
 Output:
 ----------------------------------------------------------
 Hello, Sundance!
@@ -103,11 +103,11 @@ Computing sqrt(2) with Newton's method
 [2]  Converged to  x=     1.414213562373095 after 7 iterations. Yippee!
 sqrt(2.0) = 1.414213562373095
 <end of output>
-Test time =   0.03 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"VEHExampleTest" end time: May 22 19:27 UTC
+"VEHExampleTest" end time: Jun 24 18:31 UTC
 "VEHExampleTest" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: May 22 19:27 UTC
+End testing: Jun 24 18:31 UTC

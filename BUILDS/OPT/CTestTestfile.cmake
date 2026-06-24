@@ -6,5 +6,5 @@
 # testing this directory and lists subdirectories to be tested as well.
 subdirs("etc")
 subdirs("src")
-subdirs("QuIRK")
+subdirs("python")
 subdirs("tests")

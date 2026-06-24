@@ -185,19 +185,6 @@ helloQuIRK/fast:
 .PHONY : helloQuIRK/fast
 
 #=============================================================================
-# Target rules for targets named pyplaya
-
-# Build rule for target.
-pyplaya: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pyplaya
-.PHONY : pyplaya
-
-# fast build rule for target.
-pyplaya/fast:
-	$(MAKE) $(MAKESILENT) -f QuIRK/bindings/CMakeFiles/pyplaya.dir/build.make QuIRK/bindings/CMakeFiles/pyplaya.dir/build
-.PHONY : pyplaya/fast
-
-#=============================================================================
 # Target rules for targets named TransientHeat2D.exe
 
 # Build rule for target.
@@ -253,7 +240,6 @@ help:
 	@echo "... TransientHeat2D.exe"
 	@echo "... VEHExampleTest.exe"
 	@echo "... helloQuIRK"
-	@echo "... pyplaya"
 .PHONY : help
 
 

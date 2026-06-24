@@ -167,7 +167,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAbstractEvalMediator.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAlgebraSpecifier.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceArrayOfTuples.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBamgMeshReader.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMesh.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMeshType.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicVertexView.hpp \
@@ -247,7 +246,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluator.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluatorFactory.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusMeshReader.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusNetCDFMeshReader.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusWriter.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExpr.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExprBase.hpp \
@@ -258,7 +256,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldBase.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriter.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriterBase.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFileIOChacoPartitioner.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncElementBase.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncSetAccumulator.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncWithBasis.hpp \
@@ -270,14 +267,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFunctorDomain.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussLobattoQuadrature.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussianQuadrature.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBase.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBaseHomogeneous.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh2D.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh3D.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType2D.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType3D.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher2D.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher3D.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHermiteSpectralBasis.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIdentityReorderer.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIncrementallyCreatableMesh.hpp \
@@ -296,7 +285,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMap.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMapStructure.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatlabWriter.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatrixStore.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCellFilter.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCofacetBatch.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMesh.hpp \
@@ -315,7 +303,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMultipleDeriv.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNLOp.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNitscheBC.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNodalDOFMapHN.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNoncopyable.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNonlinearExpr.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNonlinearProblem.hpp \
@@ -385,7 +372,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTestFunctionData.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTestFunctionStub.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationBase.hpp \
-  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationHN.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTrapesoidQuadrature.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleMeshReader.hpp \
   /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleSurf3D.hpp \
@@ -919,9 +905,13 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
 
+/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
+
 /usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
 
 /usr/include/x86_64-linux-gnu/bits/types.h:
 
@@ -1087,6 +1077,8 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /usr/include/c++/13/bits/unordered_map.h:
 
+/usr/include/c++/13/bits/string_view.tcc:
+
 /usr/include/c++/13/bits/streambuf.tcc:
 
 /usr/include/x86_64-linux-gnu/bits/stdlib.h:
@@ -1217,25 +1209,11 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /usr/include/c++/13/bits/basic_string.tcc:
 
-/usr/include/c++/13/bits/basic_string.h:
+/usr/include/x86_64-linux-gnu/bits/sched.h:
 
-/usr/include/c++/13/bits/basic_ios.h:
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceParameter.hpp:
 
-/usr/include/c++/13/bits/stl_heap.h:
-
-/usr/include/c++/13/bits/atomic_lockfree_defines.h:
-
-/usr/include/c++/13/bits/atomic_base.h:
-
-/usr/include/c++/13/bits/allocator.h:
-
-/usr/include/c++/13/bits/allocated_ptr.h:
-
-/usr/include/c++/13/bits/algorithmfwd.h:
-
-/usr/include/c++/13/backward/binders.h:
-
-/usr/include/c++/13/backward/auto_ptr.h:
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceStdMathOps.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriter.hpp:
 
@@ -1251,10 +1229,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusMeshReader.hpp:
 
-/usr/include/c++/13/bits/align.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluatorFactory.hpp:
-
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaMLOperator.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceRivaraElementIterator.hpp:
@@ -1268,6 +1242,10 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvalVector.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasisFamily.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceCoordExpr.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceUserDefFunctor.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvalContext.hpp:
 
@@ -1383,16 +1361,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasisDOFTopologyBase.hpp:
 
-/usr/include/c++/13/bits/alloc_traits.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMesh.hpp:
-
-/usr/include/c++/13/array:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBamgMeshReader.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceDefs.hpp:
-
 /usr/include/c++/13/bits/stl_construct.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAToCDensitySampler.hpp:
@@ -1485,6 +1453,8 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaEpetraMatrix.hpp:
 
+/usr/include/c++/13/backward/binders.h:
+
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/NOX_LineSearch_UserDefinedFactory.H:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/NOX_Common.H:
@@ -1492,10 +1462,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaEpetraMatrixMatrixSum.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExprBase.hpp:
-
-/usr/include/c++/13/bit:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/AztecOO_StatusType.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/NOX_Direction_UserDefinedFactory.H:
 
@@ -1553,6 +1519,10 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Epetra_MsrMatrix.h:
 
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncSetAccumulator.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundancePathUtils.hpp:
+
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceSubtypeEvaluator.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceDimensionalCellFilter.hpp:
@@ -1574,6 +1544,8 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEnumTypeField.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaNewtonArmijoSolverDecl.hpp:
+
+/usr/include/c++/13/bits/atomic_base.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Epetra_RowMatrix.h:
 
@@ -1602,6 +1574,10 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/NOX_StatusTest_NormF.H:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaEpetraVectorSpace.hpp:
+
+/usr/include/c++/13/bits/stl_heap.h:
+
+/usr/include/c++/13/bits/atomic_lockfree_defines.h:
 
 /usr/include/c++/13/debug/assertions.h:
 
@@ -1743,6 +1719,8 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExtrusionMeshTransformation.hpp:
 
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceDefs.hpp:
+
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Epetra_Data.h:
 
 /usr/include/c++/13/cwchar:
@@ -1774,8 +1752,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTensorBasisBase.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Epetra_Map.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusNetCDFMeshReader.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_ReductionOp.hpp:
 
@@ -1823,6 +1799,10 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBesselJY.hpp:
 
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncElementBase.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaLoadableMatrix.hpp:
+
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldBase.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleWriter.hpp:
@@ -1846,10 +1826,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBox2D.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceDummyParametrizedCurve.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType2D.hpp:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h:
 
@@ -1878,12 +1854,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /usr/include/linux/limits.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceLine2D.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceCoordExpr.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceUserDefFunctor.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBase.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
 
@@ -1936,6 +1906,10 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaTabs.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaLinearCombinationImpl.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMesh.hpp:
+
+/usr/include/c++/13/bits/alloc_traits.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceChainRuleSum.hpp:
 
@@ -2007,10 +1981,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaEigensolverBase.hpp:
 
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaLoadableMatrix.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncElementBase.hpp:
-
 /usr/include/x86_64-linux-gnu/bits/posix2_lim.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_DLLExportMacro.h:
@@ -2020,20 +1990,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_VerbosityLevel.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_GlobalMPISession.hpp:
-
-/usr/include/c++/13/bits/string_view.tcc:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFileIOChacoPartitioner.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundancePathUtils.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncSetAccumulator.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/sched.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceParameter.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceStdMathOps.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncWithBasis.hpp:
 
@@ -2063,35 +2019,13 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussianQuadrature.hpp:
 
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBaseHomogeneous.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh2D.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh3D.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType3D.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaOut.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceQuadratureFamily.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher2D.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher3D.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Epetra_Comm.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_RCPDecl.hpp:
-
-/usr/include/c++/13/bits/basic_ios.tcc:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHermiteSpectralBasis.hpp:
-
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaNonlinearSolverBase.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIdentityReorderer.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_ENull.hpp:
+
+/usr/include/c++/13/bits/basic_ios.h:
 
 /usr/include/c++/13/istream:
 
@@ -2126,8 +2060,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatlabWriter.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceSet.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatrixStore.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCellFilter.hpp:
 
@@ -2184,12 +2116,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /usr/include/c++/13/bits/ios_base.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_TableEntry.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNodalDOFMapHN.hpp:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceUserDefOpCommonEvaluator.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNoncopyable.hpp:
 
@@ -2254,6 +2180,10 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/ml_elementagx.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundancePolygon2D.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/PlayaOut.hpp:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceQuadratureFamily.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceRivaraEdge.hpp:
 
@@ -2367,6 +2297,8 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_Hashtable.hpp:
 
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceUserDefOpCommonEvaluator.hpp:
+
 /usr/include/c++/13/bits/stl_algobase.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceConfig.h:
@@ -2396,8 +2328,6 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /usr/include/c++/13/iostream:
 
 /usr/include/asm-generic/errno.h:
-
-/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationHN.hpp:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_Comm.hpp:
 
@@ -2445,11 +2375,17 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_RCP.hpp:
 
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Epetra_Comm.h:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_RCPDecl.hpp:
+
 /usr/include/x86_64-linux-gnu/bits/environments.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/az_aztec_defs.h:
 
 /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/Teuchos_RCPNode.hpp:
+
+/usr/include/c++/13/bits/allocator.h:
 
 /usr/include/c++/13/bits/ptr_traits.h:
 
@@ -2606,3 +2542,25 @@ tests/CMakeFiles/LotkaVolterra2D.exe.dir/LotkaVolterra2D.cpp.o: /home/kjames13/C
 /usr/include/asm-generic/errno-base.h:
 
 /usr/include/c++/13/algorithm:
+
+/usr/include/c++/13/array:
+
+/usr/include/c++/13/backward/auto_ptr.h:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/AztecOO_StatusType.h:
+
+/usr/include/c++/13/bit:
+
+/usr/include/c++/13/bits/allocated_ptr.h:
+
+/usr/include/c++/13/bits/algorithmfwd.h:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluatorFactory.hpp:
+
+/usr/include/c++/13/bits/align.h:
+
+/home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHermiteSpectralBasis.hpp:
+
+/usr/include/c++/13/bits/basic_ios.tcc:
+
+/usr/include/c++/13/bits/basic_string.h:

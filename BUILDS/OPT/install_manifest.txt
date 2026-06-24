@@ -29,4 +29,8 @@
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/CMakeLists.txt
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/TransientHeat2D.cpp
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/VEHExampleTest.cpp
+/home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/.pytest_cache/CACHEDIR.TAG
+/home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/.pytest_cache/.gitignore
+/home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/.pytest_cache/v/cache/nodeids
+/home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/.pytest_cache/README.md
 /home/kjames13/Code/helloQuIRK/BUILDS/OPT/./tests/LotkaVolterra2D.cpp

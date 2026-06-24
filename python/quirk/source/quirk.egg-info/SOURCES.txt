@@ -1,0 +1,9 @@
+pyproject.toml
+source/linalg/__init__.py
+source/linalg/linops.py
+source/linalg/linsolvers.py
+source/quirk.egg-info/PKG-INFO
+source/quirk.egg-info/SOURCES.txt
+source/quirk.egg-info/dependency_links.txt
+source/quirk.egg-info/requires.txt
+source/quirk.egg-info/top_level.txt

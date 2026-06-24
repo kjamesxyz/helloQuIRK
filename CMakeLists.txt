@@ -91,7 +91,7 @@ CONFIGURE_FILE(src/${PROJECT_NAME}Config.hpp.in include/${PROJECT_NAME}Config.hp
 
 ADD_SUBDIRECTORY(etc)
 ADD_SUBDIRECTORY(src)
-add_subdirectory(QuIRK)
+add_subdirectory(python)
 
 # ENABLE_TESTING() must be invoked before the tests directory 
 # gets processed. 

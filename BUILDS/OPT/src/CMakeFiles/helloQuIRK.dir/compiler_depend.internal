@@ -168,7 +168,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAbstractEvalMediator.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAlgebraSpecifier.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceArrayOfTuples.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBamgMeshReader.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMesh.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMeshType.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicVertexView.hpp
@@ -248,7 +247,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluator.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluatorFactory.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusMeshReader.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusNetCDFMeshReader.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusWriter.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExpr.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExprBase.hpp
@@ -259,7 +257,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldBase.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriter.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriterBase.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFileIOChacoPartitioner.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncElementBase.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncSetAccumulator.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncWithBasis.hpp
@@ -271,14 +268,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFunctorDomain.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussLobattoQuadrature.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussianQuadrature.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBase.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBaseHomogeneous.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh2D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh3D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType2D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType3D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher2D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher3D.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHermiteSpectralBasis.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIdentityReorderer.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIncrementallyCreatableMesh.hpp
@@ -297,7 +286,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMap.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMapStructure.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatlabWriter.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatrixStore.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCellFilter.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCofacetBatch.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMesh.hpp
@@ -316,7 +304,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMultipleDeriv.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNLOp.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNitscheBC.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNodalDOFMapHN.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNoncopyable.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNonlinearExpr.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNonlinearProblem.hpp
@@ -386,7 +373,6 @@ src/CMakeFiles/helloQuIRK.dir/VEHExampleSrc.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTestFunctionData.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTestFunctionStub.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationBase.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationHN.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTrapesoidQuadrature.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleMeshReader.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleSurf3D.hpp
@@ -1041,7 +1027,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAbstractEvalMediator.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceAlgebraSpecifier.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceArrayOfTuples.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBamgMeshReader.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMesh.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicSimplicialMeshType.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceBasicVertexView.hpp
@@ -1121,7 +1106,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluator.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceEvaluatorFactory.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusMeshReader.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusNetCDFMeshReader.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExodusWriter.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExpr.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceExprBase.hpp
@@ -1132,7 +1116,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldBase.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriter.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFieldWriterBase.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFileIOChacoPartitioner.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncElementBase.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncSetAccumulator.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFuncWithBasis.hpp
@@ -1144,14 +1127,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceFunctorDomain.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussLobattoQuadrature.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceGaussianQuadrature.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBase.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNDoFMapBaseHomogeneous.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh2D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesh3D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType2D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMeshType3D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher2D.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHNMesher3D.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceHermiteSpectralBasis.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIdentityReorderer.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceIncrementallyCreatableMesh.hpp
@@ -1170,7 +1145,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMap.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMapStructure.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatlabWriter.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMatrixStore.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCellFilter.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMaximalCofacetBatch.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMesh.hpp
@@ -1189,7 +1163,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceMultipleDeriv.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNLOp.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNitscheBC.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNodalDOFMapHN.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNoncopyable.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNonlinearExpr.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceNonlinearProblem.hpp
@@ -1259,7 +1232,6 @@ src/CMakeFiles/helloQuIRK.dir/helloQuIRK.cpp.o
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTestFunctionData.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTestFunctionStub.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationBase.hpp
- /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTransformationHN.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTrapesoidQuadrature.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleMeshReader.hpp
  /home/kjames13/Code/TTUTrilinos/BUILDS/OPT/include/SundanceTriangleSurf3D.hpp
