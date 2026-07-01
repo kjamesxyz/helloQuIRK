@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: quirk
+Version: 0.4.0
+Summary: Python interpretor for Numerical Solver implementation in Sundance
+Requires-Dist: numpy
+Requires-Dist: pybind11
+Requires-Dist: scikit-build-core
+Requires-Dist: scipy

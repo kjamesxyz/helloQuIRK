@@ -1,0 +1,4 @@
+numpy
+pybind11
+scikit-build-core
+scipy
